@@ -16,7 +16,7 @@ Specializing in Distributed Microservices, Domain-Driven GraphQL Platforms, Head
 
 ### 👨‍💻 About Me
 
-I am a **Lead Full-Stack Architect and Founding Engineer** with over 5 years of hands-on expertise delivering end-to-end digital ecosystems—spanning research, system design, distributed microservices, cross-platform mobile apps, cloud DevOps, and enterprise cybersecurity.
+I am a **Lead Full-Stack Architect and Founding Engineer** with over 6 years of hands-on expertise delivering end-to-end digital ecosystems—spanning research, system design, distributed microservices, cross-platform mobile apps, cloud DevOps, and enterprise cybersecurity.
 
 - 🎓 **Postgraduate Studies:** Currently pursuing **Master of Science (M.S.) in Computer Science** at **Scaler Neovarsity / Woolf** (Licensed Higher Education Institution in Europe, accredited by MFHEA / European Qualifications Framework).
 - 💼 **Current Role:** Technical leadership at **Gig Jobs India Private Limited**, architecting an Nx monorepo of 9 NestJS microservices, gRPC inter-service communication, Next.js 16 portals, React Native mobile apps, and AWS FinOps optimization.
@@ -57,8 +57,8 @@ I am a **Lead Full-Stack Architect and Founding Engineer** with over 5 years of 
 - **Signal Processing & Mobile Engine:** Adaptive 1Euro filter, kinematic dead-reckoning predictor, $O(1)$ spatial hash grid, **React Native Skia** C++ GPU rendering, **React Native Vision Camera**, zero-GC ring buffer, and procedural WebAudio synthesis.
 
 #### 6. [Code My Resume (CMR)](https://github.com/skr2270/CodeMyResume)
-*Automated Codebase Scanner, ATS Resume & Profile Generator*
-- **Architecture:** Scan-first developer intelligence CLI (`src/cmr/`) that discovers all `*.md` files, detects structural topology (microservices vs. modular monolith), parses infra/git telemetry, and compiles a Single-Source `ResumeAST` into PDF, HTML, Markdown, GitHub READMEs, and LinkedIn Packs.
+*Architecture & Spec Complete (`v0.1.0-alpha`) — Ground-Truth Codebase-to-Career Compiler*
+- **Design & Capabilities:** Offline scanner & compiler architecture covering multi-repo structural topology (microservices vs. modular monolith), git branch/remote & `Co-authored-by:` telemetry, non-git ZIP safety, Hybrid Corporate / NDA Brag-Doc Mode, multi-stack Java/.NET/IaC/ML discovery, `sanitizer.py` InfoSec redaction, and `ResumeAST` compilation into Two-Pass ReportLab PDF, HTML, Markdown, GitHub `README.md`, and LinkedIn Packs *(Phase 1 Python CLI implementation next)*.
 
 #### 7. [UWA 3D Experience](https://github.com/skr2270)
 *Immersive Scroll-Driven WebGL 3D Cinematic Journey*
@@ -100,7 +100,7 @@ I am a **Lead Full-Stack Architect and Founding Engineer** with over 5 years of 
 
 - **Master of Science (M.S.) in Computer Science**  
   *Scaler Neovarsity / Woolf* (Licensed European Higher Education Institution, accredited by MFHEA / ECTS)  
-  *Expected Completion:* 2026 / 2027  
+  *Expected Completion:* 2027  
   *Specialization: Advanced Distributed Systems, Scalable Cloud Architecture, Machine Learning, System Design*
 - **Bachelor of Technology (B.Tech) in Computer Science & Engineering**  
   *Viswanadha Institute of Technology and Management (JNTUK)* | Graduated: April 2022
