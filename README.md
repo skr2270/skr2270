@@ -7,8 +7,8 @@
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sk.r.2270@gmail.com)
 [![Portfolio / Projects](https://img.shields.io/badge/Architecture-Portfolio-blueviolet?style=for-the-badge&logo=codeforces&logoColor=white)](#-flagship-architectural-projects)
 
-**Lead Full-Stack Architect & Founding Engineer**  
-Specializing in Distributed Microservices, Domain-Driven GraphQL Platforms, Headless Mobile Commerce, Document Intelligence & Cloud Systems.
+**Fractional CTO & Independent Solutions Architect**  
+Partnering with startups & businesses on Distributed Microservices, Domain-Driven GraphQL Platforms, Headless Mobile Commerce, Document Intelligence & Cloud Systems.
 
 </div>
 
@@ -16,14 +16,14 @@ Specializing in Distributed Microservices, Domain-Driven GraphQL Platforms, Head
 
 ### 👨‍💻 About Me
 
-I am a **Lead Full-Stack Architect and Founding Engineer** with over 6 years of hands-on expertise delivering end-to-end digital ecosystems—spanning research, system design, distributed microservices, cross-platform mobile apps, cloud DevOps, and enterprise cybersecurity.
+I am an independent **Fractional CTO and Principal Full-Stack Architect** with over 6 years of hands-on expertise taking products from research and system design to production scale—spanning distributed microservices, cross-platform mobile apps, cloud DevOps, FinOps, and enterprise cybersecurity.
 
+- 💼 **Flagship Contract Partner:** Retained Contract Architect at **Gig Jobs India Private Limited** (*transitioned from Full-Time to Contract Partner in Dec 2026*), leading an Nx monorepo of 9 NestJS microservices, gRPC inter-service communication, Next.js 16 portals, React Native mobile apps, and 64.5% AWS FinOps optimization.
+- 🏢 **Independent Consulting Practice:** Partnering as Fractional CTO with businesses like **The Horizon Collections** and **Rate My Employee (RME)**—shipping headless mobile commerce on Google Cloud Run, NestJS + PostGIS SaaS platforms, App Store / Play Store launches, Zoho POS/Razorpay/Shiprocket integrations, and retail staff enablement.
 - 🎓 **Postgraduate Studies:** Currently pursuing **Master of Science (M.S.) in Computer Science** at **Scaler Neovarsity / Woolf** (Licensed Higher Education Institution in Europe, accredited by MFHEA / European Qualifications Framework).
-- 💼 **Current Role:** Technical leadership at **Gig Jobs India Private Limited**, architecting an Nx monorepo of 9 NestJS microservices, gRPC inter-service communication, Next.js 16 portals, React Native mobile apps, and AWS FinOps optimization.
-- 🏢 **Digital Transformation & Operations:** Served as Fractional CTO for multi-store retail brands (**The Horizon Collections**), leading headless commerce on Google Cloud Run, multi-vendor integrations (Zoho POS, Razorpay, PhonePe, Shiprocket, Breeze), and retail staff training.
-- 🛡️ **Cybersecurity Foundation:** Former Cybersecurity Analyst (VAPT, Network Security, Digital Forensics & Incident Response) with an innate security-first approach to software design, authorization guards, and DPDPA 2023 compliance.
+- 🛡️ **Cybersecurity Foundation:** Former Cybersecurity Analyst (VAPT, Network Security, Digital Forensics & Incident Response) bringing security-by-design, DigiLocker KYC, and DPDPA 2023 compliance to every client build.
 - ⚡ **AI-Augmented Velocity:** Utilizing AI development workflows across research, architecture, implementation, security auditing, and deployment.
-- 📍 **Location:** Visakhapatnam, Andhra Pradesh, India.
+- 📍 **Location:** Visakhapatnam, Andhra Pradesh, India *(Working with clients globally — Remote / Hybrid)*.
 
 ---
 
@@ -107,9 +107,11 @@ I am a **Lead Full-Stack Architect and Founding Engineer** with over 6 years of 
 
 ---
 
-### 📬 Let's Connect
+### 📬 Let's Connect & Client Inquiries
 
-- **Email:** [sk.r.2270@gmail.com](mailto:sk.r.2270@gmail.com)
+Available independently for **Fractional CTO retainers**, **0-to-1 MVP / SaaS & mobile app builds**, **AWS/GCP FinOps cost audits**, and **security hardening**:
+
+- **Email (Client Inquiries):** [sk.r.2270@gmail.com](mailto:sk.r.2270@gmail.com)
 - **LinkedIn:** [linkedin.com/in/sai-kumar-rayavarapu-167a6a2b0](https://www.linkedin.com/in/sai-kumar-rayavarapu-167a6a2b0)
 - **GitHub:** [@skr2270](https://github.com/skr2270)
-- **Location:** Visakhapatnam, India
+- **Location:** Visakhapatnam, India (Remote Global)
