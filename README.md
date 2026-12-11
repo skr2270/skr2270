@@ -30,43 +30,43 @@ I am an independent **Fractional CTO and Principal Full-Stack Architect** with o
 ### 🚀 Flagship Architectural Projects
 
 #### 1. Gig Jobs India (GJI) — *Retained Contract Ecosystem*
-*High-Throughput Gig Workforce & Marketplace Infrastructure*
-- **Full-Stack Ecosystem:** 9 NestJS microservices in an Nx Monorepo (`gateway`, `auth`, `user`, `job`, `chat`, `notification`, `file`, `request`, `lookup`), Next.js 16 SSR web portal (`gji-portal`), static Next.js 16 operations console (`gji-admin`), and React Native `0.82.1` mobile client (`gji-mobile`).
-- **Inter-Service gRPC, Queues & Observability:** Internal **gRPC (`Port 50051`)** RPCs (`CreditWallet`, `DebitWallet`), **BullMQ** + Bull Board queues, **Socket.IO Redis Adapter**, and **NestJS Observe** distributed tracing & flamegraphs.
-- **AWS FinOps & Security:** Decommissioned unused Amazon MQ brokers to cut backend AWS costs by **64.5% (~$95/month)**, remediated 4 critical (P0) security vulnerabilities, fixed wallet payout ledger math, and deployed on **AWS EC2 (PM2 + Nginx SSL)**, **Amazon RDS PostgreSQL**, **ElastiCache Redis**, and **Netlify**.
+*High-Throughput 3-Persona Gig Workforce & Marketplace Infrastructure*
+- **Full-Stack Ecosystem & Mobile:** 9 NestJS microservices in an Nx Monorepo (`gateway`, `auth`, `user`, `job`, `chat`, `notification`, `file`, `request`, `lookup`), Next.js 16 SSR marketplace (`gji-portal`: geo-matched Near-Me feed, quiet-hours scheduling, normalized 1–10 `JobReview` system, Google for Jobs `JobPosting` JSON-LD), static Next.js 16 console (`gji-admin`), and React Native `0.82.1` app (`gji-mobile` with OTP attendance check-in/out & GPS geofencing, hiring progress, & live chat).
+- **gRPC, Queues, Invoices & Master Data:** Internal **gRPC (`Port 50051`)** RPCs (`CreditWallet`, `DebitWallet`, `GetSubscription`), 4-queue **BullMQ** + native Queue Manager (`/queues`) & Bull Board, **Socket.IO Redis Adapter**, `pdfkit` streamed **GST Rule 46 Tax Invoices** (<10 MB RAM), **160K+ IFSC & 155K+ Indian pincode** lookup service, and **NestJS Observe** distributed tracing.
+- **Ops, FinOps & Security:** Built Redis-cached `profile.config` (<2ms hits), POV Avatar Framing, coupon/subscription billing, India heatmap, and a **42-procedure In-App Operations SOP Hub (`/sop`, `/help`)**; decommissioned unused Amazon MQ brokers (**64.5% / ~$95/mo AWS savings**), remediated 4 P0 vulns, cut sessions to `httpOnly` cookies, and deployed on **AWS EC2 (PM2 + Nginx SSL)**, **Amazon RDS PostgreSQL**, **ElastiCache Redis**, **AWS S3 / Cloudflare R2**, and **Netlify**.
 
 #### 2. The Horizon Collections (HC) — *Headless Commerce & Retail Transformation*
 *Headless Mobile Commerce & Multi-Store Retail Digital Transformation*
-- **Mobile & Security:** React Native / **Expo SDK 58 CNG** (`com.thehorizoncollections.app`) with Hermes, **21 Jest test suites (183 tests)**, ProGuard/R8, Android Keystore, **Expo Observe** telemetry, and **EAS Build / Update OTA**.
-- **Cloud Run BFF & Integrations:** Containerized **Node.js 22 LTS Fastify BFF** on **Google Cloud Run (`asia-south1`)** with **Google Cloud Pub/Sub**, **Secret Manager**, **FCM HTTP v1**, dynamic multi-provider checkout (**Breeze / super.money, Razorpay Magic, GoKwik**), plus Zoho POS, PhonePe, Shiprocket, MyOperator, Bitespeed, and Linkfliq (Hey Pipr).
-- **Business Operations:** Scaled digital operations across 4 physical retail stores (Visakhapatnam & Hyderabad), configured Google Merchant Center profiles, and trained store staff.
+- **Mobile & Auth Security:** React Native / **Expo SDK 58 CNG** (`com.thehorizoncollections.app`) with Hermes, **21 Jest suites (183 tests)**, ProGuard/R8, **Android Keystore TEE**, **Shopify Storefront GraphQL (85% CDN payload cut)**, **OAuth 2.0 + RFC 7636 PKCE** Customer Account API, **Expo Observe**, and **EAS Build / Update OTA**.
+- **Cloud Run BFF, Checkout & Logistics:** Containerized **Node.js 22 LTS Fastify BFF** on **Google Cloud Run (`asia-south1`)** handling raw-body `X-Breeze-Signature` HMAC-SHA256 webhooks, 503 circuit breaking, **Google Cloud Pub/Sub**, deduplicated **FCM HTTP v1**, 24-hr OAuth token rotation, dynamic multi-provider checkout (**Breeze / super.money Blaze SDK, Razorpay Magic, GoKwik**, UPI intent, native fallback), and live **4-carrier AWB tracking (`DTDC, Delhivery, India Post, Ekart`)**.
+- **Business Operations:** Integrated Zoho POS, PhonePe, Shiprocket, MyOperator, Bitespeed & Linkfliq (Hey Pipr), scaled 4 retail stores (Visakhapatnam & Hyderabad), configured Google Merchant Center profiles, and trained store staff.
 
 #### 3. PDF Consolidator — *Statutory Document Intelligence Engine*
-*Enterprise Document Intelligence, Multi-ERP Parsing & Statutory Logistics Engine*
-- **Core Engine:** Python 3.10+ document layout analyzer and **ReportLab** PDF generation engine built for The Horizon Collections, enforcing statutory **GST Rule 55** compliance with Indian currency words (`Crores/Lakhs/Paise`).
-- **Parsing & Logistics:** Multi-ERP parsers (**Zoho POS/Inventory, Tally, Spatial**), circular ingestion guards, 3-tuple SKU consolidation `(SKU, Cost Price, HSN)`, fleet vehicle manifests, and 3-tab Excel (`.xlsx`) warehouse audit checklists.
+*Enterprise Document Intelligence, Layout Auditor & Statutory Logistics Engine*
+- **Layout Analyzer & Multi-ERP Parsing:** Python 3.10+ **5-module Layout & QC Audit Analyzer** (`geometry`, `typography`, `palette`, `table_grid`, flagging `Qty × Rate ≠ Amount` mismatches & ID gaps), multi-ERP parsers (**Zoho POS/Inventory, Tally, Spatial**) + OCR fallback, cloud-drive hydration check, and circular ingestion guards.
+- **Consolidation, PDF/Excel & Web UI:** Incremental `--delta-report` & `--exclude-bags` 3-tuple SKU consolidation `(SKU, Cost Price, HSN)` with Indian currency words (`Crores/Lakhs/Paise`), two-pass **ReportLab GST Rule 55** delivery challans, Fleet Vehicle Manifests, 3-tab Excel (`.xlsx`) checklists, and **Flask Interactive Web Dashboard (`app.py`, `:8050`)** backed by SQLite & 8 `pytest` suites.
 
 #### 4. Rate My Employee (RME) — *Enterprise Workforce Governance Platform*
-*Enterprise Workforce Governance, Verification & Rating Ecosystem*
-- **Architecture:** Domain-driven **NestJS v11** modular backend (**21 domain feature modules**), **Apollo Server v4 GraphQL**, **PostgreSQL 16 + PostGIS** (27 schema migrations), and **Next.js 15** App Router admin portal.
-- **Mobile & Publishing:** **49-screen React Native (`v2.1.6`)** app published to **Google Play Store** (Android 15 16 KB ELF page alignment) and **Apple App Store** (Guideline 5.1.1(v)); automated DigiLocker Aadhaar KYC, GSTIN verification, deployed on **Ubuntu 24.04 LTS (`PM2` + `Nginx TLS 1.3`)**.
+*Enterprise Workforce Governance, Verification & Rating Ecosystem (`ratemyemployee.in`)*
+- **Architecture & Privacy:** Domain-driven **NestJS v11** backend (**21 feature modules**, 3 REST controllers, 4-bucket `CustomThrottlerGuard`), **Apollo Server v4 GraphQL**, **PostgreSQL 16 + PostGIS** (27 migrations), salted HMAC-SHA256 `aadhaarHash` deduplication (zero plaintext Aadhaar), DigiLocker PKI validation, and **Next.js 15** portal (same-origin `/graphql` proxy + **`pdf-lib` / `jszip` vector QR poster engine**).
+- **Mobile & Publishing:** **52-screen React Native (`v2.1.6`)** app across 5 journeys live on **Google Play Store** (Android 15 16 KB ELF alignment, MLKit QR scanner) and **Apple App Store** (Guideline 5.1.1(v)), running DigiLocker Aadhaar KYC & GSTIN checks on **Ubuntu 24.04 LTS (`PM2` + `Nginx TLS 1.3`)**.
 
 #### 5. FluxRush & FluxRush Mobile — *Low-Latency CV Arcade Engine*
 *Ultra-Low Latency Real-Time Finger-Tracking Arcade Game & CV Engine*
-- **Threading Pipeline:** Decoupled dual-loop architecture running **MediaPipe** Hand Landmarker inference inside background Web Workers (20–30 FPS) while rendering at 60–120 FPS (<50ms input latency).
-- **Signal Processing & Mobile Engine:** Adaptive 1Euro filter, kinematic dead-reckoning predictor, $O(1)$ spatial hash grid, **React Native Skia** C++ GPU rendering, **React Native Vision Camera**, zero-GC ring buffer, and procedural WebAudio synthesis.
+- **Threading Pipeline:** Decoupled dual-loop architecture running **MediaPipe** Hand Landmarker in Web Workers (20–30 FPS, automatic GPU-to-CPU fallback) while rendering at 60–120 FPS (<50ms latency) with auto-handover to touch/keyboard controls.
+- **Signal Processing & Mobile Engine:** Adaptive 1Euro filter, Kalman drift reset, $O(1)$ spatial hash grid, double-buffered glow sprite cache, adaptive quality watchdog, colorblind-safe mode, 1,000+ particle stress test, **React Native Skia** C++ GPU canvas, **Vision Camera** (Kotlin/Swift), and procedural WebAudio synthesis.
 
 #### 6. [Code My Resume (CMR)](https://github.com/skr2270/CodeMyResume)
 *Architecture & Spec Complete (`v0.1.0-alpha`) — Ground-Truth Codebase-to-Career Compiler*
 - **Design & Capabilities:** Offline scanner & compiler architecture covering multi-repo structural topology (microservices vs. modular monolith), git branch/remote & `Co-authored-by:` telemetry, non-git ZIP safety, Hybrid Corporate / NDA Brag-Doc Mode, multi-stack Java/.NET/IaC/ML discovery, `sanitizer.py` InfoSec redaction, and `ResumeAST` compilation into Two-Pass ReportLab PDF, HTML, Markdown, GitHub `README.md`, and LinkedIn Packs *(Phase 1 Python CLI implementation next)*.
 
 #### 7. UWA 3D Experience — *Scroll-Driven WebGL Documentary*
-*Immersive Scroll-Driven WebGL 3D Cinematic Journey*
-- **Visuals:** Three.js, React Three Fiber, Drei, and GLSL shaders illustrating a 5-Act "Source to Sip" narrative with dynamic liquid fill shaders, physical refraction, interactive SKU visualizers, and BIS/FSSAI regulatory showcases.
+*Immersive Scroll-Driven 5-Act WebGL 3D Cinematic Journey*
+- **WebGL & Performance:** React 18, Vite 7, Three.js, R3F, Drei, Lenis 1.3, and GSAP 3.15 featuring custom GLSL XZ water mirror, `FluidCoreOrb` Fresnel sphere, Voronoi caustics, `onBeforeCompile` bottle/meniscus slosh shaders (`300ml–20L` PET/Jar), Frame-0 `gl.compile` pre-warm, 0-Hz React re-renders, zero-FBO mobile ACES fallback, `0` `knip` dead-code issues, and automated `llms.txt` deployed via **Hostinger Business** (`dev.uwawater.com` / `uwawater.com`).
 
 #### 8. Kiki Photography — *Interactive Luxury Editorial Experience*
 *Luxury Editorial Cinematography Brand Experience*
-- **Creative Tech:** Built with **Vite, Modern Vanilla JS, Vanilla CSS, HTML5 Canvas 2D Engine, GSAP ScrollTrigger, Lenis, and Web Audio API**—featuring a Dual Aperture Engine (35mm vs. 85mm) with synthesized mechanical shutter acoustics, 2.5x gemstone macro loupe, 3D magazine spread physics, and 120fps video scrubber SMPTE console.
+- **Creative Tech & Core Web Vitals:** Built with **Vite, Modern Vanilla JS, HTML5 Canvas 2D Engine, GSAP ScrollTrigger, Lenis, and Web Audio API**—featuring a Dual Aperture Engine (35mm/85mm) with iOS 0ms shutter acoustics, 2.5x macro loupe, 3D magazine spread, 120fps Canvas silk-wave & zari scrubber, **3-Way Color Lab** (`S-Log3` / `Kodak 2383 LUT` / `Master Grade`), Private Vault `<dialog>`, responsive **AVIF/WebP pipeline (`756.5 KB total` vs `~7.5 MB`)**, **100/100/100 Lighthouse**, 7-node Schema.org `@graph`, and `@vercel/analytics` on **Vercel Edge Network**.
 
 ---
 
@@ -77,20 +77,20 @@ I am an independent **Fractional CTO and Principal Full-Stack Architect** with o
 │ Domain                   │ Technologies & Frameworks                                        │
 ├──────────────────────────┼──────────────────────────────────────────────────────────────────┤
 │ Languages                │ TypeScript, JavaScript (ESNext), Python 3, SQL, PHP              │
-│ Full-Stack & 3D Web      │ Next.js 16/15 (React 19), React 18, Three.js, React Three Fiber, │
-│                          │ Tailwind CSS, GSAP, Lenis, HTML5 Canvas 2D, Web Audio API        │
+│ Full-Stack & 3D Web      │ Next.js 16/15 (React 19), React 18, Three.js/R3F (GLSL), Lenis,  │
+│                          │ Tailwind CSS, GSAP, HTML5 Canvas 2D, Web Audio API, Flask        │
 │ Mobile Engineering       │ React Native (0.82–0.87, Expo SDK 58 CNG & Bare), Shopify Skia,  │
 │                          │ Vision Camera, EAS Build/OTA, ProGuard/R8, Android Keystore      │
 │ Backend & Distributed    │ NestJS v11 (Nx Monorepo & Modular Design), gRPC, Apollo GraphQL, │
 │                          │ BullMQ, Fastify, Express, Socket.IO Redis Adapter, NestJS Observe│
 │ Databases & Caching      │ PostgreSQL 16, PostGIS, Amazon RDS, Redis (ElastiCache), MongoDB,│
 │                          │ TypeORM, MySQL, SQLite                                           │
-│ Cloud, DevOps & Deploy   │ AWS (EC2, RDS, S3, ElastiCache), Google Cloud (Cloud Run,        │
-│                          │ Pub/Sub, Secret Manager, FCM v1), Docker, Nginx TLS, PM2, Netlify│
-│ Security & Compliance    │ VAPT (Burp Suite, Nessus, Nmap, OWASP ZAP), DigiLocker KYC,      │
-│                          │ DPDPA 2023, GST Rule 55, OAuth 2.0 PKCE, JWT/Passport, Forensics │
-│ Business Integrations    │ Zoho POS/Inventory, PhonePe, Razorpay, Shiprocket, Breeze        │
-│                          │ (super.money), MyOperator, Bitespeed, Google Merchant Center     │
+│ Cloud, DevOps & Deploy   │ AWS (EC2, RDS, S3, ElastiCache), Cloudflare R2, GCP (Cloud Run,  │
+│                          │ Pub/Sub, FCM v1), Docker, Nginx, PM2, Hostinger/Netlify/Vercel   │
+│ Security & Compliance    │ VAPT (Burp Suite, Nessus, Nmap, OWASP ZAP), DigiLocker KYC       │
+│                          │ (HMAC-SHA256), DPDPA 2023, GST Rules 46/55, OAuth 2.0 PKCE       │
+│ Business Integrations    │ Zoho POS/Inventory, Tally, PhonePe, Razorpay, Shiprocket, Breeze │
+│                          │ (super.money), DTDC/Delhivery/Ekart, MyOperator, Bitespeed, GMC  │
 └──────────────────────────┴──────────────────────────────────────────────────────────────────┘
 ```
 
